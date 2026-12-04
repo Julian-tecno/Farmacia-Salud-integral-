@@ -17,7 +17,7 @@ Sistema de punto de venta de escritorio para una farmacia, hecho en **Java + Jav
 
 | Requisito | Dónde está |
 |---|---|
-| Encapsulamiento y setters defensivos | `modelo.productos.Producto`, `Medicamento`, `RecetaMedica`, `PagoTarjeta`… |
+| Encapsulamiento y setters defensivos | modelo.productos.Producto, `Medicamento`, `RecetaMedica`, `PagoTarjeta`… |
 | Uso justificado de `static` | `modelo.ventas.GeneradorFolios` (folios), `Producto.contadorInstancias`, `config.ConfiguracionFarmacia` |
 | Herencia con clase abstracta | `Producto` → `Medicamento` → `MedicamentoVentaLibre` / `MedicamentoControlado`; `Producto` → `MaterialCuracion`; `MetodoPago` → `PagoEfectivo` / `PagoTarjeta` |
 | Agregación / composición | `Inventario` ◇ `Producto`, `Venta` ◆ `DetalleVenta` |
