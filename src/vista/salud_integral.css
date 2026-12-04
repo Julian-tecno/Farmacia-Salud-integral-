@@ -1,0 +1,261 @@
+/* Estilos compartidos por las pantallas, diálogos, controles y estados visuales de la farmacia. */
+/* Fondo general cálido y limpio */
+.root-pane {
+    -fx-background-color: #FDF8FA;
+    -fx-font-family: "Segoe UI", sans-serif;
+}
+
+/* Barra superior con el nombre Farmacia Salud ∫ */
+.top-header {
+    -fx-background-color: linear-gradient(to right, #FCE7F3, #F5D0FE);
+    -fx-padding: 14px 24px;
+    -fx-border-color: #FBCFE8;
+    -fx-border-width: 0 0 1.5px 0;
+}
+
+.brand-title {
+    -fx-font-size: 22px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #831843;
+}
+
+/* Pestañas (Ventas, Inventario, Corte de Caja) */
+.tab-pane .tab-header-area .tab-header-background {
+    -fx-background-color: #FDF8FA;
+}
+
+.tab-pane .tab {
+    -fx-background-color: #FCE7F3;
+    -fx-background-radius: 10px 10px 0 0;
+    -fx-padding: 8px 18px;
+    -fx-font-weight: bold;
+}
+
+.tab-pane .tab:selected {
+    -fx-background-color: #DB2777;
+}
+
+.tab-pane .tab:selected .tab-label {
+    -fx-text-fill: #FFFFFF;
+}
+
+/* Tarjetas blancas con sombra suave */
+.card {
+    -fx-background-color: #FFFFFF;
+    -fx-background-radius: 16px;
+    -fx-border-radius: 16px;
+    -fx-border-color: #FCE7F3;
+    -fx-border-width: 1px;
+    -fx-effect: dropshadow(three-pass-box, rgba(219, 39, 119, 0.08), 12, 0, 0, 4);
+    -fx-padding: 16px;
+}
+
+.product-card:hover {
+    -fx-border-color: #F472B6;
+    -fx-border-width: 1.5px;
+    -fx-cursor: hand;
+}
+
+/* Botones de filtro de categorías (mantiene exactamente tu estilo original) */
+.btn-categoria {
+    -fx-background-color: #FCE7F3;
+    -fx-text-fill: #9D174D;
+    -fx-font-weight: bold;
+    -fx-background-radius: 20px;
+    -fx-padding: 8px 16px;
+}
+
+.btn-categoria:hover {
+    -fx-background-color: #FBCFE8;
+    -fx-cursor: hand;
+}
+
+.btn-categoria:selected {
+    -fx-background-color: #DB2777;
+    -fx-text-fill: #FFFFFF;
+}
+
+/* Botón principal de Cobrar (tu estilo original + variante compacta para diálogos) */
+.btn-cobrar {
+    -fx-background-color: linear-gradient(to right, #EC4899, #DB2777);
+    -fx-text-fill: #FFFFFF;
+    -fx-font-size: 17px;
+    -fx-font-weight: bold;
+    -fx-background-radius: 12px;
+    -fx-padding: 14px 20px;
+    -fx-effect: dropshadow(three-pass-box, rgba(219, 39, 119, 0.25), 8, 0, 0, 3);
+}
+
+.btn-cobrar:hover {
+    -fx-background-color: #BE185D;
+    -fx-cursor: hand;
+}
+
+.btn-cobrar:disabled {
+    -fx-opacity: 0.5;
+}
+
+.btn-dialogo {
+    -fx-font-size: 13px;
+    -fx-padding: 10px 18px;
+}
+
+/* Botón secundario (tu estilo original exacto) */
+.btn-cancelar {
+    -fx-background-color: #FFF1F2;
+    -fx-text-fill: #E11D48;
+    -fx-border-color: #FECDD3;
+    -fx-border-radius: 10px;
+    -fx-background-radius: 10px;
+    -fx-font-weight: bold;
+}
+
+/* Buscador redondeado */
+.text-field {
+    -fx-background-color: #FFFFFF;
+    -fx-border-color: #F9A8D4;
+    -fx-border-radius: 20px;
+    -fx-background-radius: 20px;
+    -fx-padding: 8px 16px;
+}
+
+.text-field:focused {
+    -fx-border-color: #DB2777;
+    -fx-border-width: 1.5px;
+}
+
+/* Tabla limpia */
+.table-view {
+    -fx-background-color: transparent;
+    -fx-border-color: #FCE7F3;
+    -fx-border-radius: 10px;
+}
+
+.table-view .column-header-background {
+    -fx-background-color: #FDF2F8;
+}
+
+.table-view .column-header .label {
+    -fx-text-fill: #831843;
+    -fx-font-weight: bold;
+}
+
+.table-row-cell:selected {
+    -fx-background-color: #FCE7F3;
+    -fx-text-fill: #831843;
+}
+
+/* Fondo raíz para diálogos */
+.dialog-root {
+    -fx-background-color: #FFFFFF;
+    -fx-padding: 24px;
+}
+
+/* Quitar doble borde interno en ComboBox, DatePicker y Spinner */
+.combo-box, .date-picker, .spinner {
+    -fx-background-color: #FFFFFF;
+    -fx-border-color: #F9A8D4;
+    -fx-border-radius: 20px;
+    -fx-background-radius: 20px;
+}
+
+.spinner .text-field, .date-picker .text-field, .combo-box .text-field {
+    -fx-background-color: transparent;
+    -fx-border-color: transparent;
+    -fx-padding: 6px 10px;
+}
+
+/* RadioButton y CheckBox con paleta rosa */
+.radio-button .radio, .check-box .box {
+    -fx-background-color: #FFFFFF;
+    -fx-border-color: #F472B6;
+    -fx-border-width: 1.5px;
+}
+
+.radio-button .radio {
+    -fx-border-radius: 12px;
+    -fx-background-radius: 12px;
+}
+
+.check-box .box {
+    -fx-border-radius: 4px;
+    -fx-background-radius: 4px;
+}
+
+.radio-button:selected .dot, .check-box:selected .mark {
+    -fx-background-color: #DB2777;
+}
+
+/* TextArea estilizado (para el ticket) */
+.text-area {
+    -fx-background-color: #FFFDFD;
+    -fx-border-color: #F9A8D4;
+    -fx-border-radius: 12px;
+    -fx-background-radius: 12px;
+}
+
+.text-area .content {
+    -fx-background-color: #FFFDFD;
+    -fx-background-radius: 12px;
+}
+
+.ticket-area {
+    -fx-font-family: "Consolas", "Monospaced";
+    -fx-font-size: 12px;
+}
+
+.scroll-pane > .viewport {
+    -fx-background-color: transparent;
+}
+
+/* Estados especiales e insignias de las tarjetas de producto */
+.product-card-inactivo {
+    -fx-opacity: 0.6;
+    -fx-background-color: #F9FAFB;
+    -fx-border-color: #E5E7EB;
+}
+
+.product-card-alerta {
+    -fx-border-color: #F59E0B;
+    -fx-border-width: 1.5px;
+}
+
+.badge-poco-stock, .badge-agotado, .badge-caducado {
+    -fx-background-radius: 10px;
+    -fx-padding: 2px 8px;
+    -fx-font-weight: bold;
+}
+
+.badge-poco-stock {
+    -fx-background-color: #FEF3C7;
+    -fx-text-fill: #92400E;
+}
+
+.badge-agotado {
+    -fx-background-color: #E5E7EB;
+    -fx-text-fill: #374151;
+}
+
+.badge-caducado {
+    -fx-background-color: #FEE2E2;
+    -fx-text-fill: #991B1B;
+}
+
+/* Etiquetas de error y tipos de alerta */
+.error-label {
+    -fx-text-fill: #DC2626;
+    -fx-font-size: 12px;
+    -fx-font-weight: bold;
+}
+
+.alerta-error {
+    -fx-text-fill: #DC2626;
+}
+
+.alerta-exito {
+    -fx-text-fill: #059669;
+}
+
+.alerta-aviso {
+    -fx-text-fill: #D97706;
+}

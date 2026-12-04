@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Vista para confirmar el cobro y capturar los datos del método de pago elegido. -->
+
+<?import java.lang.String?>
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.Region?>
+<?import javafx.scene.layout.VBox?>
+<?import javafx.scene.text.Font?>
+
+<VBox fx:controller="controlador.DialogoCobroController" maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefWidth="400.0" spacing="14.0" styleClass="dialog-root" stylesheets="@salud_integral.css" xmlns="http://javafx.com/javafx/27.0.1.1" xmlns:fx="http://javafx.com/fxml/1">
+   <padding>
+      <Insets bottom="24.0" left="24.0" right="24.0" top="24.0" />
+   </padding>
+   <children>
+      <Label text="Confirmar Cobro" textFill="#831843">
+         <font>
+            <Font name="System Bold" size="18.0" />
+         </font>
+      </Label>
+      <Label fx:id="lblMetodoCobro" text="Método: Efectivo" textFill="#9d174d">
+         <font>
+            <Font name="System Bold" size="13.0" />
+         </font>
+      </Label>
+      <HBox alignment="CENTER_LEFT">
+         <children>
+            <Label text="Total a pagar:">
+               <font>
+                  <Font size="14.0" />
+               </font>
+            </Label>
+            <Region HBox.hgrow="ALWAYS" />
+            <Label fx:id="lblTotalCobrar" text="\$0.00" textFill="#db2777">
+               <font>
+                  <Font name="System Bold" size="22.0" />
+               </font>
+            </Label>
+         </children>
+      </HBox>
+      <VBox fx:id="panelEfectivo" spacing="8.0">
+         <children>
+            <TextField fx:id="txtMontoRecibido" promptText="Monto recibido ($)" />
+            <HBox alignment="CENTER_LEFT">
+               <children>
+                  <Label text="Cambio:" />
+                  <Region HBox.hgrow="ALWAYS" />
+                  <Label fx:id="lblCambio" text="\$0.00" textFill="#831843">
+                     <font>
+                        <Font name="System Bold" size="18.0" />
+                     </font>
+                  </Label>
+               </children>
+            </HBox>
+         </children>
+      </VBox>
+      <VBox fx:id="panelTarjeta" spacing="8.0">
+         <children>
+            <TextField fx:id="txtUltimosDigitos" promptText="Últimos 4 dígitos de la tarjeta" />
+            <TextField fx:id="txtAutorizacion" promptText="Número de autorización" />
+         </children>
+      </VBox>
+      <Label fx:id="lblErrorCobro" managed="false" styleClass="error-label" visible="false" wrapText="true" />
+      <HBox alignment="CENTER_RIGHT" spacing="12.0">
+         <children>
+            <Button fx:id="btnCancelarCobro" cancelButton="true" mnemonicParsing="false" styleClass="btn-cancelar" text="Cancelar" />
+            <Button fx:id="btnFinalizarVenta" defaultButton="true" mnemonicParsing="false" text="Finalizar Venta">
+               <styleClass>
+                  <String fx:value="btn-cobrar" />
+                  <String fx:value="btn-dialogo" />
+               </styleClass>
+            </Button>
+         </children>
+      </HBox>
+   </children>
+</VBox>

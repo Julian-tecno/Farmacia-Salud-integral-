@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Pantalla de acceso para que el cajero inicie su sesión de trabajo. -->
+
+<?import java.lang.String?>
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.PasswordField?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.image.Image?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.VBox?>
+<?import javafx.scene.text.Font?>
+
+<VBox fx:controller="controlador.LoginController" alignment="CENTER" style="-fx-background-color: #FCE7F3;" stylesheets="@salud_integral.css" xmlns="http://javafx.com/javafx/27.0.1.1" xmlns:fx="http://javafx.com/fxml/1">
+   <children>
+      <VBox alignment="TOP_CENTER" maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefWidth="520.0" spacing="16.0" styleClass="card">
+         <children>
+            <ImageView fitHeight="120.0" fitWidth="240.0" pickOnBounds="true" preserveRatio="true">
+               <image>
+                  <Image url="@logo_farmacia.png" />
+               </image>
+            </ImageView>
+            <Label text="Control de Acceso • Caja Única" textFill="#9d174d">
+               <font>
+                  <Font name="System Bold" size="14.0" />
+               </font>
+            </Label>
+            <HBox alignment="CENTER" spacing="18.0">
+               <children>
+                  <ImageView fitHeight="115.0" fitWidth="115.0" pickOnBounds="true" preserveRatio="true">
+                     <image>
+                        <Image url="@mascota_farmacia.png" />
+                     </image>
+                  </ImageView>
+                  <VBox alignment="CENTER_LEFT" spacing="12.0" HBox.hgrow="ALWAYS">
+                     <children>
+                        <TextField fx:id="txtUsuario" promptText="Usuario o ID de cajero" />
+                        <PasswordField fx:id="txtPassword" promptText="Contraseña" />
+                        <Label fx:id="lblErrorLogin" managed="false" styleClass="error-label" visible="false" wrapText="true" />
+                     </children>
+                  </VBox>
+               </children>
+            </HBox>
+            <Button fx:id="btnIniciarTurno" defaultButton="true" maxWidth="1.7976931348623157E308" mnemonicParsing="false" text="Iniciar Turno">
+               <styleClass>
+                  <String fx:value="btn-cobrar" />
+                  <String fx:value="btn-dialogo" />
+               </styleClass>
+            </Button>
+         </children>
+         <padding>
+            <Insets bottom="30.0" left="30.0" right="30.0" top="30.0" />
+         </padding>
+      </VBox>
+   </children>
+   <padding>
+      <Insets bottom="35.0" left="35.0" right="35.0" top="35.0" />
+   </padding>
+</VBox>

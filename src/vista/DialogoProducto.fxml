@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Formulario para dar de alta o editar productos y sus datos según la categoría. -->
+
+<?import java.lang.String?>
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.CheckBox?>
+<?import javafx.scene.control.ComboBox?>
+<?import javafx.scene.control.DatePicker?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.VBox?>
+<?import javafx.scene.text.Font?>
+
+<VBox fx:controller="controlador.DialogoProductoController" maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefWidth="440.0" spacing="12.0" styleClass="dialog-root" stylesheets="@salud_integral.css" xmlns="http://javafx.com/javafx/27.0.1.1" xmlns:fx="http://javafx.com/fxml/1">
+   <padding>
+      <Insets bottom="24.0" left="24.0" right="24.0" top="24.0" />
+   </padding>
+   <children>
+      <Label fx:id="lblTituloDialogo" text="Registrar Producto" textFill="#831843">
+         <font>
+            <Font name="System Bold" size="18.0" />
+         </font>
+      </Label>
+      <ComboBox fx:id="cmbCategoria" maxWidth="1.7976931348623157E308" prefWidth="150.0" promptText="Selecciona la categoría..." />
+      <HBox spacing="10.0">
+         <children>
+            <TextField fx:id="txtCodigo" promptText="Código único" HBox.hgrow="ALWAYS" />
+            <TextField fx:id="txtPrecio" promptText="Precio ($)" HBox.hgrow="ALWAYS" />
+         </children>
+      </HBox>
+      <TextField fx:id="txtNombre" promptText="Nombre del producto" />
+      <TextField fx:id="txtStock" promptText="Cantidad en stock" />
+      <VBox fx:id="panelMedicamento" spacing="10.0">
+         <children>
+            <TextField fx:id="txtLote" promptText="Número de Lote" />
+            <DatePicker fx:id="dpCaducidad" maxWidth="1.7976931348623157E308" promptText="Fecha de caducidad" />
+            <CheckBox fx:id="chkAntibiotico" managed="false" mnemonicParsing="false" text="Es antibiótico" visible="false" />
+         </children>
+      </VBox>
+      <HBox fx:id="panelMaterial" spacing="10.0">
+         <children>
+            <TextField fx:id="txtUnidadesEmpaque" promptText="Unidades por empaque" HBox.hgrow="ALWAYS" />
+            <TextField fx:id="txtPrecioEmpaque" promptText="Precio por empaque ($)" HBox.hgrow="ALWAYS" />
+         </children>
+      </HBox>
+      <Label fx:id="lblErrorProducto" managed="false" styleClass="error-label" visible="false" wrapText="true" />
+      <HBox alignment="CENTER_RIGHT" spacing="12.0">
+         <children>
+            <Button fx:id="btnCancelarProducto" cancelButton="true" mnemonicParsing="false" styleClass="btn-cancelar" text="Cancelar" />
+            <Button fx:id="btnGuardarProducto" defaultButton="true" mnemonicParsing="false" text="Guardar Producto">
+               <styleClass>
+                  <String fx:value="btn-cobrar" />
+                  <String fx:value="btn-dialogo" />
+               </styleClass>
+            </Button>
+         </children>
+      </HBox>
+   </children>
+</VBox>

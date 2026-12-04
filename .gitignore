@@ -1,0 +1,11 @@
+# Bases de datos locales (cada quien genera la suya al ejecutar)
+farmacia.db
+prueba_farmacia.db
+
+# Compilados
+*.class
+bin/
+out/
+
+# SDK de JavaFX (cada integrante lo descarga en lib/)
+lib/openjfx*/

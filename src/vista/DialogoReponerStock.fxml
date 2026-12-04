@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Vista para indicar la cantidad y confirmar la reposición de existencias. -->
+
+<?import java.lang.String?>
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.VBox?>
+<?import javafx.scene.text.Font?>
+
+<VBox fx:controller="controlador.DialogoReponerStockController" maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefWidth="380.0" spacing="14.0" styleClass="dialog-root" stylesheets="@salud_integral.css" xmlns="http://javafx.com/javafx/27.0.1.1" xmlns:fx="http://javafx.com/fxml/1">
+   <children>
+      <Label text="Reponer Stock de Inventario" textFill="#831843">
+         <font>
+            <Font name="System Bold" size="18.0" />
+         </font>
+      </Label>
+      <Label fx:id="lblProductoReponer" text="Producto: Paracetamol 500mg" textFill="#6b7280">
+         <font>
+            <Font size="13.0" />
+         </font>
+      </Label>
+      <TextField fx:id="txtCodigoReponer" promptText="Código del Producto" />
+      <TextField fx:id="txtCantidadReponer" promptText="Cantidad de unidades a sumar" />
+      <Label fx:id="lblErrorReponer" managed="false" styleClass="error-label" visible="false" wrapText="true" />
+      <HBox alignment="CENTER_RIGHT" spacing="12.0">
+         <children>
+            <Button fx:id="btnCancelarReponer" cancelButton="true" mnemonicParsing="false" styleClass="btn-cancelar" text="Cancelar" />
+            <Button fx:id="btnConfirmarReponer" defaultButton="true" mnemonicParsing="false" text="Confirmar Ingreso">
+               <styleClass>
+                  <String fx:value="btn-cobrar" />
+                  <String fx:value="btn-dialogo" />
+               </styleClass>
+            </Button>
+         </children>
+      </HBox>
+   </children>
+   <padding>
+      <Insets bottom="24.0" left="24.0" right="24.0" top="24.0" />
+   </padding>
+</VBox>

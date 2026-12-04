@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Vista para registrar el efectivo contado y confirmar el corte de caja. -->
+
+<?import java.lang.String?>
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.VBox?>
+<?import javafx.scene.text.Font?>
+
+<VBox fx:controller="controlador.DialogoCorteController" maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefWidth="420.0" spacing="14.0" styleClass="dialog-root" stylesheets="@salud_integral.css" xmlns="http://javafx.com/javafx/27.0.1.1" xmlns:fx="http://javafx.com/fxml/1">
+   <padding>
+      <Insets bottom="24.0" left="24.0" right="24.0" top="24.0" />
+   </padding>
+   <children>
+      <Label text="Corte de Jornada" textFill="#831843">
+         <font>
+            <Font name="System Bold" size="18.0" />
+         </font>
+      </Label>
+      <Label fx:id="lblInfoCorte" text="Cajero: Administrador • Fecha: Hoy" textFill="#9d174d">
+         <font>
+            <Font name="System Bold" size="12.0" />
+         </font>
+      </Label>
+      <Label fx:id="lblEfectivoEsperado" text="Efectivo esperado en caja: $0.00" textFill="#374151">
+         <font>
+            <Font name="System Bold" size="14.0" />
+         </font>
+      </Label>
+      <Label fx:id="lblTotalTarjetaCorte" text="Total cobrado con tarjeta: $0.00" textFill="#6b7280">
+         <font>
+            <Font size="13.0" />
+         </font>
+      </Label>
+      <TextField fx:id="txtEfectivoContado" promptText="Ingresa el efectivo contado en caja ($)" />
+      <Label fx:id="lblDiferenciaCorte" text="Diferencia: $0.00 (Cuadrado)" textFill="#059669">
+         <font>
+            <Font size="14.0" />
+         </font>
+      </Label>
+      <Label fx:id="lblErrorCorte" managed="false" styleClass="error-label" visible="false" wrapText="true" />
+      <HBox alignment="CENTER_RIGHT" spacing="12.0">
+         <children>
+            <Button fx:id="btnCancelarCorte" cancelButton="true" mnemonicParsing="false" styleClass="btn-cancelar" text="Cancelar" />
+            <Button fx:id="btnConfirmarCorte" defaultButton="true" mnemonicParsing="false" text="Confirmar Corte">
+               <styleClass>
+                  <String fx:value="btn-cobrar" />
+                  <String fx:value="btn-dialogo" />
+               </styleClass>
+            </Button>
+         </children>
+      </HBox>
+   </children>
+</VBox>

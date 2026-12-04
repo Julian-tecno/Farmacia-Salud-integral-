@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Vista para mostrar el comprobante de venta ya generado y permitir cerrarlo. -->
+
+<?import java.lang.String?>
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TextArea?>
+<?import javafx.scene.layout.VBox?>
+<?import javafx.scene.text.Font?>
+
+<VBox fx:controller="controlador.DialogoTicketController" alignment="TOP_CENTER" maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefWidth="460.0" spacing="14.0" styleClass="dialog-root" stylesheets="@salud_integral.css" xmlns="http://javafx.com/javafx/27.0.1.1" xmlns:fx="http://javafx.com/fxml/1">
+   <padding>
+      <Insets bottom="24.0" left="24.0" right="24.0" top="24.0" />
+   </padding>
+   <children>
+      <Label text="Comprobante de Venta" textFill="#831843">
+         <font>
+            <Font name="System Bold" size="18.0" />
+         </font>
+      </Label>
+      <TextArea fx:id="txtContenidoTicket" editable="false" prefHeight="320.0" prefWidth="200.0" styleClass="ticket-area" />
+      <Button fx:id="btnCerrarTicket" defaultButton="true" maxWidth="1.7976931348623157E308" mnemonicParsing="false" text="Listo / Cerrar">
+         <styleClass>
+            <String fx:value="btn-cobrar" />
+            <String fx:value="btn-dialogo" />
+         </styleClass>
+      </Button>
+   </children>
+</VBox>

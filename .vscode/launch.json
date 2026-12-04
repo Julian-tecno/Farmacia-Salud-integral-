@@ -1,0 +1,21 @@
+// Configuraciones para ejecutar la aplicación de farmacia y las pruebas del backend desde VS Code.
+{
+    "version": "0.2.0",
+    "configurations": [
+        
+        {
+            "type": "java",
+            "name": "App (Farmacia)",
+            "request": "launch",
+            "mainClass": "app.App",
+            "vmArgs": "--module-path \"C:/javafx-sdk-27.0.1.1/lib\" --add-modules javafx.controls,javafx.fxml --enable-native-access=ALL-UNNAMED -Dfile.encoding=UTF-8 -Dstdout.encoding=UTF-8"
+        },
+        {
+            "type": "java",
+            "name": "Pruebas del backend",
+            "request": "launch",
+            "mainClass": "pruebas.PruebaBackend",
+            "vmArgs": "--enable-native-access=ALL-UNNAMED -Dfile.encoding=UTF-8 -Dstdout.encoding=UTF-8"
+        }
+    ]
+}

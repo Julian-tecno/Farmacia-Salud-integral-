@@ -1,0 +1,23 @@
+// Ajustes de VS Code para localizar el código fuente, los compilados y las bibliotecas Java.
+{
+    "java.project.sourcePaths": [
+        "src"
+    ],
+    "java.project.outputPath": "bin",
+    "java.project.referencedLibraries": [
+        "c:\\javafx-sdk-27.0.1.1\\lib\\javafx.media.jar",
+        "c:\\javafx-sdk-27.0.1.1\\lib\\javafx.swing.jar",
+        "c:\\javafx-sdk-27.0.1.1\\lib\\javafx.fxml.jar",
+        "lib/sqlite-jdbc-3.41.2.2.jar",
+        "c:\\javafx-sdk-27.0.1.1\\lib\\jdk.jsobject.jar",
+        "c:\\javafx-sdk-27.0.1.1\\lib\\jfx.incubator.richtext.jar",
+        "c:\\javafx-sdk-27.0.1.1\\lib\\javafx.base.jar",
+        "c:\\javafx-sdk-27.0.1.1\\lib\\javafx-swt.jar",
+        "c:\\javafx-sdk-27.0.1.1\\lib\\javafx.web.jar",
+        "c:\\javafx-sdk-27.0.1.1\\lib\\javafx.controls.jar",
+        "c:\\javafx-sdk-27.0.1.1\\lib\\javafx.graphics.jar",
+        "c:\\javafx-sdk-27.0.1.1\\lib\\jfx.incubator.input.jar"
+    ],
+    "git.ignoreLimitWarning": true,
+    "java.format.settings.url": ".vscode/java-formatter.xml"
+}
