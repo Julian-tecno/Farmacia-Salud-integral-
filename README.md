@@ -44,7 +44,7 @@ Sistema de punto de venta de escritorio para una farmacia, hecho en **Java + Jav
    ```
    C:\javafx-sdk-27.0.1.1\lib\javafx.controls.jar
    ```
-   Esta es la ubicación que usan `.vscode/settings.json` y `.vscode/launch.json`; cada integrante debe instalar el SDK en esa ruta en su equipo. JavaFX no se incluye en el proyecto comprimido.
+   Esta es la ubicación que usan `.vscode/settings.json` y `.vscode/launch.json`; fue necesario instalar el SDK en esa ruta en los equipos. JavaFX no se incluye en el proyecto comprimido.
 3. **Abrir la carpeta** `FarmaciaPOO` en VS Code y esperar a que cargue el proyecto Java.
 4. **Ejecutar la aplicación:** en *Run and Debug* elige **"App (Farmacia)"** y presiona.
    - Usuario: `admin` • Contraseña: `1234`
